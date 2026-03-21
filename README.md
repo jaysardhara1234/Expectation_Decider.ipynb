@@ -1,5 +1,4 @@
 # Expectation_Decider.ipynb
-
 📊 PR.2 Expectation Decider – Probability Analysis Project
 📌 Project Overview
 
@@ -14,6 +13,7 @@ Attendance → Percentage of attendance
 Group_discussion (Yes/No) → Participation in group discussions
 Previous_test_score → Score in previous test
 Final_Exam_Result (Pass/Fail) → Final outcome
+
 🎯 Objectives
 Understand basic probability concepts
 Calculate empirical and theoretical probability
@@ -27,6 +27,7 @@ Marginal Probability
 Conditional Probability
 Apply Bayes Theorem
 Interpret relationships between variables
+
 🧠 Key Concepts Used
 Probability Theory
 Conditional Probability
@@ -34,14 +35,16 @@ Independence of Events
 Binomial Distribution
 Bayes Theorem
 Data Analysis using Python
+
 🛠️ Tools & Technologies
 Python
 Libraries:
-pandas
-numpy
-matplotlib
-scipy
-matplotlib-venn (optional)
+  pandas
+  numpy
+  matplotlib
+  scipy
+  matplotlib-venn (optional)
+
 📊 Analysis Performed
 1. Probability Basics
 Defined probability and key terminology
@@ -66,6 +69,7 @@ Marginal Probability
 Conditional Probability
 8. Bayes Theorem
 Calculated probability of passing given high attendance
+
 📈 Key Findings
 Higher study hours increase probability of passing
 Students with high attendance (>80%) perform better
